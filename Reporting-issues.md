@@ -14,6 +14,6 @@ we will send you to this page and expect you to redo your whole installation bef
 
 ## 2. Share a log
 
-You can share a log of your installation by choosing "" in the final menu or when an error occurs and you are dropped into a terminal.
+You can share a log of your installation by choosing "Return To Command Prompt" (option 4) in the final menu or when an error occurs and you are dropped into a terminal.
 
 Executing `cat /tmp/anarchy.log | nc termbin.com 9999` will return a short url, which you should write down and share along with any other info you may have.
