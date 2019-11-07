@@ -36,4 +36,4 @@ You may also locally view the installation log by choosing "View Install Log" (o
 
 Executing `cat /tmp/anarchy.log | nc termbin.com 9999` will return a short url, which you should write down and share along with any other info you may have.
 
-**If you don't take the time to do all of the above, then your bug report will not be considered a priority and will possibly be closed without any warning.**
+#### If you don't take the time to do all of the above, then your bug report will not be considered a priority and will possibly be closed without any warning.
