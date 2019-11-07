@@ -1,4 +1,4 @@
-## 1. Update the installer
+# 1. Update the installer
 
 Have you updated Anarchy before using it?
 
