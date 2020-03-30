@@ -39,7 +39,7 @@ The fastest method, although not the easiest for most beginners, is to use `dd`.
 Replace `x` with your USB device's letter (use `lsblk` to check which letter
 it was assigned, usually it's 'b'):
 
-`sudo dd if=<anarchy-image.iso> of=/dev/sdx status=progress oflag=sync`
+`sudo dd if=<anarchy-image.iso> of=/dev/sdx status=progress conv=fsync`
 
 You can also use GUI based software such as
 [Etcher](https://www.balena.io/etcher/).
